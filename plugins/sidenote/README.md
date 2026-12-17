@@ -12,7 +12,7 @@ long answer without scrolling the terminal.
 
 Claude writes the content to `/tmp/claude-sidenotes/<name>.md` (or a code
 extension when the note is one piece of code), then runs
-`tmux split-window -h -l 30% -t "$TMUX_PANE" nvim <file>`. `$TMUX_PANE` is the pane
+`tmux split-window -h -l 40% -t "$TMUX_PANE" nvim <file>`. `$TMUX_PANE` is the pane
 of the session, so the split appears next to it even when another pane has
 focus. The pane closes when you quit nvim. macOS clears `/tmp` at reboot.
 
