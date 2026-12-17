@@ -1,12 +1,13 @@
 # claude-setup
 
-My Claude Code setup, as a plugin marketplace with three plugins.
+My Claude Code setup, as a plugin marketplace with four plugins.
 
 | Plugin | What it does | Manual step |
 |---|---|---|
 | [`tmux-attention`](plugins/tmux-attention) | Marks the tmux window of a session that waits for your input | one `source-file` line in `~/.tmux.conf` |
 | [`context-statusline`](plugins/context-statusline) | Status line with model, effort, context-window fill, and cache state | one `statusLine` block in `~/.claude/settings.json` |
 | [`share-local`](plugins/share-local) | Saves artifacts into a folder that a local web server publishes, on this Mac, the local network, or a Tailscale tailnet | run `/share-local:setup` |
+| [`sidenote`](plugins/sidenote) | Opens content, by default Claude's last message, in nvim in a new tmux pane | none |
 
 ## Install
 
@@ -32,6 +33,12 @@ My Claude Code setup, as a plugin marketplace with three plugins.
 
 ```
 /plugin install share-local@claude-setup
+```
+
+5. Install `sidenote`:
+
+```
+/plugin install sidenote@claude-setup
 ```
 
 Then do the manual step for each plugin. For `share-local`, run

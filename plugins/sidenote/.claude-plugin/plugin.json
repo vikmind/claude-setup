@@ -1,0 +1,13 @@
+{
+  "name": "sidenote",
+  "version": "0.1.0",
+  "description": "Opens content, by default Claude's last message, in nvim in a new tmux pane next to the session",
+  "author": {
+    "name": "Viktor Marchenko"
+  },
+  "keywords": [
+    "tmux",
+    "nvim",
+    "notes"
+  ]
+}
