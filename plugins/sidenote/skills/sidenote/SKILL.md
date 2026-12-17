@@ -17,6 +17,6 @@ Write the content to a file and open it in nvim in a new tmux pane.
    - `<slug>` is a short kebab-case name for the content. If the file exists, add `-2`, `-3`, and so on.
    - `<ext>` is `md` for prose, or the language extension (`py`, `sql`, `json`, ...) when the whole note is one piece of code, so nvim highlights it.
 4. Open it next to this session's pane:
-   `tmux split-window -h -l 30% -t "$TMUX_PANE" nvim "<file>"`
+   `tmux split-window -h -l 40% -t "$TMUX_PANE" nvim "<file>"`
    The pane closes when nvim quits.
 5. Reply with the file path, in one line.

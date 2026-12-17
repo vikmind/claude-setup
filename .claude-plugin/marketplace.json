@@ -35,7 +35,7 @@
       "name": "sidenote",
       "source": "./plugins/sidenote",
       "description": "Opens content, by default Claude's last message, in nvim in a new tmux pane next to the session",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Viktor Marchenko"
       }
